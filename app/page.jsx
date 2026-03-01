@@ -4,7 +4,7 @@ import React from 'react'
 const Page = () => {
   return (
    <div className="  flex  justify-center items-center h-screen">
-      <Button>My First shadcn Button 🚀</Button>
+      <Button>Hello Shadcn Button 🚀</Button>
     </div>
   )
 }
